@@ -1,0 +1,6 @@
+{
+  "name": "FaceTalk",
+  "description": "Real-time video chat app with augmented reality 3D face masks and facial movement tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
